@@ -1,6 +1,10 @@
 ;;;; book.lisp — paalam (#39 main.lisp split): book protocol + each book + open-book
 (in-package :paalam)
 
+;; Defined (with its default) in settings.lisp, which loads after this file.
+;; Proclaim it special here so %dir-image-files does not compile it as an undefined free variable.
+(defvar *recursive*)
+
 ;;; ------------------------------------------------------------------
 ;;; book protocol
 ;;; ------------------------------------------------------------------
