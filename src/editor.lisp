@@ -192,6 +192,7 @@ to menu.lisp and applies immediately."
            (let ((props (dotnet:invoke (dotnet:invoke e "GetCurrentPoint" item) "get_Properties")))
              (dotnet:invoke props "get_IsLeftButtonPressed")))
          (start-drag (item gk id e)     ; start drag in place with the live PointerPressedEventArgs
+           (declare (ignore item))
            ;; TreeViewItem captures the pointer on press, so a deferred PointerMoved start is impossible.
            ;; DoDragDropAsync does nothing if there is no movement (a pure click is safe).
            (unless (car dragging)
