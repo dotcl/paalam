@@ -273,7 +273,7 @@ internal static class Program
             // Pass the first argument (folder/archive/image). run-paalam blocks until the window closes.
             var cmd = Environment.GetCommandLineArgs();
             object? target = cmd.Length > 1 ? cmd[1] : null;
-            DotclHost.Call("RUN-PAALAM", target);
+            DotclHost.Call("PAALAM:RUN-PAALAM", target);
         }
         catch (Exception ex)
         {

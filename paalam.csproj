@@ -49,8 +49,8 @@
     <!-- HEIC/HEIF decode (pure C# via Openize.Heic, no native deps, MIT) (#13).
          SkiaSharp shares the 3.119 pulled in via PDFtoImage (compatibility verified). Decode only. -->
     <PackageReference Include="SkiaSharp.Heic" Version="0.0.1" />
-    <!-- e2e: official 0.1.13 (local feed dotcl-0.1.13). Remove nuget.config once published to nuget.org. -->
-    <PackageReference Include="DotCL.Runtime" Version="0.1.13" />
+    <!-- dotcl comes from nuget.org. -->
+    <PackageReference Include="DotCL.Runtime" Version="0.1.38" />
   </ItemGroup>
 
   <ItemGroup>
